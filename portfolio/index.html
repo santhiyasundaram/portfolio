@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <div class="logo">MyPortfolio</div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="hero-text">
+            <h1>Hello, I'm <span>santhiyasundaram</span></h1>
+            <p>A Passionate Web Developer</p>
+            <button class="btn" onclick="scrollToSection('projects')">View Projects</button>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about">
+        <h2>About Me</h2>
+        <p>
+            I am a dedicated web developer with skills in HTML, CSS, JavaScript 
+            and modern UI design. I love creating beautiful and functional websites 
+            with smooth animations and responsive layouts.
+        </p>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="projects">
+        <h2>Projects</h2>
+
+        <div class="project-grid">
+            <div class="project-card">
+                <h3>Project 1</h3>
+                <p>A cool project you developed with modern UI.</p>
+                <button class="btn-sm">View</button>
+            </div>
+
+            <div class="project-card">
+                <h3>Project 2</h3>
+                <p>An innovative idea with advanced functionality.</p>
+                <button class="btn-sm">View</button>
+            </div>
+
+            <div class="project-card">
+                <h3>Project 3</h3>
+                <p>A unique project built using JavaScript.</p>
+                <button class="btn-sm">View</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+        <h2>Contact</h2>
+        <p>Let's connect through any platform below:</p>
+
+        <div class="icons">
+            <a href="#"><img src="https://img.icons8.com/ios-glyphs/60/github.png"></a>
+            <a href="#"><img src="https://img.icons8.com/ios-glyphs/60/linkedin-circled.png"></a>
+            <a href="#"><img src="https://img.icons8.com/ios-glyphs/60/email.png"></a>
+        </div>
+    </section>
+
+    <footer>
+        © 2026 Your Name — All Rights Reserved
+    </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
